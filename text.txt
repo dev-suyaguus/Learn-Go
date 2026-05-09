@@ -1,3 +1,5 @@
 Belajar GoLang
 
 - go mod init nama-module
+
+tes dev-suyaguus
